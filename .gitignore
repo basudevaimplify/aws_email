@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment variables
+.env
+*.env
+.env.local
+.env.*.local
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data files (runtime generated)
+data/
+*.pkl
+*.index
+
+# Keep sample CSV but ignore user data
+# test.csv is included as sample
+*_leads.csv
+*_contacts.csv
+uploaded_*.csv
+
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Credentials and sensitive files
+*credentials.csv
+*_credentials.csv
+*accessKeys.csv
+*_accessKeys.csv
+BedrockAPIKey*.csv
+*.pem
+*.key
+
+# Uploads
+.streamlit_uploads/
+
+# Cache
+.cache/
+
+# Elastic Beanstalk
+.elasticbeanstalk/
+beanstalk-deploy.zip
+eb-deploy-*/
+deploy-*.zip
+
+# Docker
+*.tar
+docker-compose.override.yml
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*~

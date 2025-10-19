@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Data files
+data/
+*.csv
+*.json
+*.pkl
+*.index
+
+# Include apple_full_product_details.pdf for vector database
+# *.pdf excluded but we need the product details PDF
+
+# Credentials
+.env
+*credentials.csv
+
+# Documentation
+*.md
+!README.md
+
+# Uploads
+.streamlit_uploads/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
